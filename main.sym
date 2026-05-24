@@ -1,0 +1,272 @@
+004-005 @READ_PROGRAM_MEMORY8.P1
+004-005 @WRITE_PROGRAM_MEMORY8.P2
+008     PSP_DATA
+015     CCP_1_LOW
+015     CCP_1
+016     CCP_1_HIGH
+01B     CCP_2_LOW
+01B     CCP_2
+01C     CCP_2_HIGH
+020-021 strtok.save
+022     dht22_rh1
+023     dht22_rh2
+024     dht22_t1
+025     dht22_t2
+026     dht22_csum
+027-028 dht22_temp
+029-02A dht22_humidity
+02B.0   dht22_timeout
+02B.1   servo_side
+02C-02F tempC
+030-033 humidity
+034-035 @sprintf_string
+036-039 loop.i
+036-037 setup.c
+038-045 setup.@STRING755
+03A-03D loop.start_time
+03E-041 loop.total_seconds
+042-043 loop.d
+044-04D loop.@STRING762
+046-047 setup.s
+048-054 setup.@STRING757
+04E-04F loop.r
+050-05A loop.@STRING764
+055     setup.@SCRATCH1
+05B     loop.b3
+05C     loop.b2
+05D     loop.b1
+05E     loop.b0
+05F-062 loop.remaining_seconds
+063-066 servo_hold.degrees
+063-066 update_display_and_dht.seconds_left
+063     loop.@SCRATCH1
+064     loop.@SCRATCH2
+065     loop.@SCRATCH3
+066     loop.@SCRATCH4
+067-06A update_display_and_dht.rawTemp
+067-068 servo_hold.ms
+067     loop.@SCRATCH5
+068     loop.@SCRATCH6
+069-06A servo_hold.i
+069     loop.@SCRATCH7
+06A     loop.@SCRATCH8
+06B-06C servo_hold.cycles
+06B-06E update_display_and_dht.rawHum
+06B     loop.@SCRATCH9
+06C     loop.@SCRATCH10
+06D-070 servo_write.degrees
+06D-06E @DIV1616.P1
+06D     loop.@SCRATCH11
+06F     update_display_and_dht.l_stat
+06F-070 @DIV1616.P1
+070     update_display_and_dht.f_stat
+071-072 servo_write.pulse_us
+071     update_display_and_dht.w_stat
+071     @DIV1616.@SCRATCH1
+072-075 update_display_and_dht.hours
+073-074 servo_write_us.pulse_us
+073-076 @MUL3232.P1
+073     servo_write.@SCRATCH1
+074     servo_write.@SCRATCH2
+075     servo_write.@SCRATCH3
+076     servo_write.@SCRATCH4
+077     @SCRATCH
+078     @SCRATCH
+078     _RETURN_
+079     @SCRATCH
+07A     @SCRATCH
+07B-07E update_display_and_dht.minutes
+07B-07E @MUL3232.P1
+07B     servo_write_us.@SCRATCH1
+07C     servo_write_us.@SCRATCH2
+07D     servo_write_us.@SCRATCH3
+07E     @delay_us1.P1
+09C.6   C1OUT
+09C.7   C2OUT
+0A0-0B0 update_display_and_dht.line1
+0A0     @MUL3232.@SCRATCH1
+0A1     @MUL3232.@SCRATCH2
+0A2     @MUL3232.@SCRATCH3
+0A3     @MUL3232.@SCRATCH4
+0A4     @MUL3232.@SCRATCH5
+0B1-0C1 update_display_and_dht.line2
+0C2-0C3 update_display_and_dht.y
+0C4-0D3 update_display_and_dht.@STRING803
+0D4-0D5 update_display_and_dht.u
+0D6-0E5 update_display_and_dht.@STRING805
+0E6     update_display_and_dht.@SCRATCH1
+0E7     update_display_and_dht.@SCRATCH2
+0E8     update_display_and_dht.@SCRATCH3
+0E9     update_display_and_dht.@SCRATCH4
+0EA     update_display_and_dht.@SCRATCH5
+0EB     update_display_and_dht.@SCRATCH6
+0EC     update_display_and_dht.@SCRATCH7
+0ED     update_display_and_dht.@SCRATCH8
+0EE     @PSTRINGCN7_784.P1
+0EE     @PRINTF_L32D_784FPFPF.P2
+0EE-0EF lcd_print.str
+0EE     lcd_setcursor.row
+0EE     update_display_and_dht.@SCRATCH9
+0EE     @FLT.@SCRATCH1
+0EF     lcd_setcursor.col
+0EF     update_display_and_dht.@SCRATCH10
+0EF     @FLT.@SCRATCH2
+10D-10E @WRITE_PROGRAM_MEMORY8.P1
+10D-10E @READ_PROGRAM_MEMORY8.P2
+110-113 @PRINTF_L32D_784.P1
+110-113 @PRINTF_L32D_784FPFPF.P2
+110-113 @FLT.P3
+110     lcd_setcursor.address
+110     lcd_print.@SCRATCH1
+110     dht22_lire.@SCRATCH1
+110     @PSTRINGCN7_784.@SCRATCH1
+111     lcd_write.c
+111     lcd_setcursor.@SCRATCH1
+111     dht22_lire.@SCRATCH2
+111     @PSTRINGCN7_784.@SCRATCH2
+112     lcd_command.cmd
+112     dht22_lire.@SCRATCH3
+112     @PSTRINGCN7_784.@SCRATCH3
+113     lcd_send.data
+113     dht22_lire.@SCRATCH4
+113     @PSTRINGCN7_784.@SCRATCH4
+114     lcd_send.mode
+114-117 @FLT.P1
+114     @PRINTF_L32D_784FPFPF.@SCRATCH1
+114     @PRINTF_L32D_784.@SCRATCH1
+115     lcd_send.h
+115     @PRINTF_L32D_784FPFPF.@SCRATCH2
+115     @PRINTF_L32D_784.@SCRATCH2
+116     lcd_send.l
+116     @PRINTF_L32D_784FPFPF.@SCRATCH3
+116     @PRINTF_L32D_784.@SCRATCH3
+117     lcd_pulse.data
+117     lcd_send.@SCRATCH1
+117     @PRINTF_L32D_784FPFPF.@SCRATCH4
+117     @PRINTF_L32D_784.@SCRATCH4
+118-119 @ITOF.P1
+118     @delay_ms1.P2
+118     DHT22_ReadByte.i
+118     lcd_pulse.@SCRATCH1
+118     DHT22_Read.@SCRATCH1
+118     @PRINTF_L32D_784FPFPF.@SCRATCH5
+118     @PRINTF_L32D_784.@SCRATCH5
+119     write_i2c.data
+119     DHT22_ReadByte.k
+119     DHT22_Read.@SCRATCH2
+119     @PRINTF_L32D_784FPFPF.@SCRATCH6
+119     @PRINTF_L32D_784.@SCRATCH6
+11A     DHT22_ReadByte.data
+11A     write_i2c.i
+11A     @PRINTF_L32D_784FPFPF.@SCRATCH7
+11A     @PRINTF_L32D_784.@SCRATCH7
+11B     DHT22_ReadByte.@SCRATCH1
+11B     @PRINTF_L32D_784FPFPF.@SCRATCH8
+11B     @PRINTF_L32D_784.@SCRATCH8
+11C-11F @DIVFF.P1
+11D-120 @MULFF.P1
+11D-120 @DIV3232.P2
+11D     @SPRINTF.P3
+11D-120 @FTOSD.P4
+120-123 @DIVFF.P1
+121-124 @DIV3232.P1
+121-124 @MULFF.P2
+121     @FTOSD.@SCRATCH1
+124     @DIVFF.@SCRATCH1
+125     @DIVFF.@SCRATCH2
+125     @DIV3232.@SCRATCH1
+125     @MULFF.@SCRATCH1
+126     @DIVFF.@SCRATCH3
+126     @DIV3232.@SCRATCH2
+126     @MULFF.@SCRATCH2
+127     @DIVFF.@SCRATCH4
+127     @DIV3232.@SCRATCH3
+127     @MULFF.@SCRATCH3
+128     @DIVFF.@SCRATCH5
+128     @DIV3232.@SCRATCH4
+128     @MULFF.@SCRATCH4
+129     @DIVFF.@SCRATCH6
+129     @DIV3232.@SCRATCH5
+129     @MULFF.@SCRATCH5
+
+ROM Allocation:
+000004  @const797.call
+000012  @delay_ms1
+000026  write_i2c
+00005A  lcd_pulse
+00005A  start_i2c
+000087  stop_i2c
+0000A1  lcd_send
+0000C6  lcd_command
+0000CD  lcd_setcursor
+0000E4  lcd_print
+0000FF  lcd_write
+000109  @DIV3232
+00015A  @delay_us1
+000169  servo_hold
+000170  @DIV1616
+0001B5  servo_write
+0001D5  @MUL3232
+000226  servo_write_us
+000273  setup
+000291  lcd_init
+00033D  DHT22_ReadByte
+0003AF  @ITOF
+0003CE  @DIVFF
+00049A  @FLT
+000527  @SPRINTF
+000536  @PRINTF_L32D_784FPFPF
+00054F  @MULFF
+0005D5  @FTOSD
+0006C4  @PRINTF_L32D_784
+000752  MAIN
+000752  @cinit1
+00076B  @cinit2
+000800  DHT22_Read
+000800  update_display_and_dht
+000800  dht22_lire
+000801  DHT22_Start
+000817  DHT22_CheckResponse
+000B9B  @PSTRINGCN7_784
+000CB5  loop
+
+Project Directory:
+    C:\Users\ALVISY\Desktop\cervo\code_2\
+
+Project Files:
+    main.c                                                  [24-mai-26 23:28  CRC=EBE39863]
+    ..\..\..\..\..\Program Files (x86)\PICC\Devices\16F877A.h [08-sept.-15 16:15  CRC=B168AC0E]
+    LCDI2C.h                                                [24-mai-26 12:30  CRC=F193C92C]
+    ..\..\..\..\..\Program Files (x86)\PICC\Drivers\string.h [26-mars-15 13:34  CRC=C4814297]
+    ..\..\..\..\..\Program Files (x86)\PICC\Drivers\stddef.h [05-sept.-14 12:47  CRC=897CEC6C]
+    ..\..\..\..\..\Program Files (x86)\PICC\Drivers\ctype.h [03-janv.-08 15:55  CRC=2D1F019F]
+    DHT22.h                                                 [24-mai-26 23:28  CRC=35FC67E4]
+
+Source signature=75F60E07
+Program memory checksum=0000
+Program memory CRC=0000
+Hex file CRC=D985
+
+Units:
+    main (main)
+
+Compiler Settings:
+    Processor:      PIC16F877A
+    Pointer Size:   16
+    ADC Range:      0-1023
+    Opt Level:      9
+    Short,Int,Long: UNSIGNED: 1,8,16
+    Float,Double:   32,32
+    Compile Mode:       CCS5
+
+Output Files:
+    XREF file:   main.xsym
+    Errors:      main.err
+    Ext Symbols: main.esym
+    INHX8:       main.hex
+    Symbols:     main.sym
+    List:        main.lst
+    Debug/COFF:  main.cof
+    Project:     main.ccspjt
+    Call Tree:   main.tre
+    Statistics:  main.STA

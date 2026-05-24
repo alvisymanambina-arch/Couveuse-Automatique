@@ -1,0 +1,88 @@
+
+ROM used:   3745/8192 (46%)
+            3884/8192 (47%) including unused fragments
+
+            2.1 Average locations per line
+            9.7 Average locations per statement
+
+RAM used:   27/368 (7%) at main() level
+            202/368 (55%) worst case
+
+Stack used: 6 worst case (6 in main + 0 for interrupts)
+Stack size: 8
+
+Lines Stmts  %   Files
+----- ----- ---  -----
+  410   142  37  main.c
+  674     0   0  ..\..\..\..\..\Program Files (x86)\PICC\Devices\16F877A.h
+  104    49  13  LCDI2C.h
+  435   129  33  ..\..\..\..\..\Program Files (x86)\PICC\Drivers\string.h
+   32     0   0  ..\..\..\..\..\Program Files (x86)\PICC\Drivers\stddef.h
+   28     0   0  ..\..\..\..\..\Program Files (x86)\PICC\Drivers\ctype.h
+   88    68  18  DHT22.h
+----- -----
+ 1771   388 Total
+
+Page ROM  %  RAM    Vol Diff  Functions:
+---- --- --- ---    --- ----  ----------
+0     20   1    1             @delay_ms1
+0     15   0    1             @delay_us1
+ Inline         0    106  1.3  start_i2c
+ Inline         0     86  1.3  stop_i2c
+0     52   1    2    371  5.5  write_i2c
+0     71   2    2    185  3.1  lcd_pulse
+0     37   1    5    259  5.4  lcd_send
+0      7   0    1     39  1.5  lcd_command
+ Inline         1     48  1.6  lcd_write
+0     37   1    3     54  2.5  lcd_print
+0     23   1    4    178  5.6  lcd_setcursor
+ Inline         0    176  1.2  lcd_init
+ Inline         0     86  1.3  DHT22_Start
+ Inline         0    143  2.6  DHT22_CheckResponse
+0    114   3    4    758  7.2  DHT22_ReadByte
+ Inline         2    511  6.0  DHT22_Read
+ Inline        12    297  6.8  dht22_lire
+0     31   1    2             @ITOF
+0    204   5   14             @DIVFF
+0     35   1    0     43  1.3  MAIN
+0    202   5   32    687  3.9  setup
+1    631  17   56   2029 11.0  loop
+0     81   2   13   1268  5.7  @DIV3232
+1   1205  32  103   2115  9.7  update_display_and_dht
+0    141   4   10    216  5.3  @FLT
+0     15   0    1    216  5.3  @SPRINTF
+ Inline        13   1218  5.8  @MULFF
+ Inline         5             @FTOSD
+0    398  11   13             @PRINTF_L32D_784FPFPF
+0     14   0    0    204  3.6  @const797
+0    142   4   12    204  3.6  @PRINTF_L32D_784
+ Inline         5    187  5.0  @PSTRINGCN7_784
+ Inline         5    204  3.6  servo_write_us
+ Inline        10    247  5.5  servo_write
+ Inline        13    216  5.3  @MUL3232
+ Inline         5    216  5.3  @DIV1616
+0    266   7   10    218  5.0  servo_hold
+ Inline         0    211  5.3  @cinit1
+
+Program metrics:
+    Functions               32
+    Statements              388
+    Comments                394
+    Volume (V)              22838
+    Difficulty (D)          142.8
+    Effort to implement (E) 3261438
+    Time to implement (T)   50 hours, 20 minutes
+    Est Delivered Bugs (B)  7
+    Cyclomatic Complexity   62
+    Maintainability (MI)    58
+
+ Segment     Used  Free
+-----------  ----  ----
+00000-00003     4  0  
+00004-007FF  1905  139  
+00800-00FFF  1836  212  
+01000-017FF     0  2048  
+01800-01FFF     0  2048  
+
+
+

@@ -1,0 +1,6 @@
+>>> Warning 205 "main.c" Line 194(1,1): Unsigned variable is never less than zero
+>>> Warning 205 "main.c" Line 377(1,1): Unsigned variable is never less than zero
+>>> Warning 204 "main.c" Line 377(1,1): Condition always FALSE
+      Memory usage:   ROM=46%      RAM=7% - 55%
+      0 Errors,  3 Warnings.
+Build Successful.

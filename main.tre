@@ -1,0 +1,155 @@
+ÀÄmain
+   ÀÄMAIN  0/35  Ram=0
+      ÃÄ@cinit1  (Inline)  Ram=0
+      ÃÄsetup  0/202  Ram=32
+      ³  ÃÄlcd_init  (Inline)  Ram=0
+      ³  ³  ÃÄ@delay_ms1  0/20  Ram=1
+      ³  ³  ÃÄlcd_command  0/7  Ram=1
+      ³  ³  ³  ÀÄlcd_send  0/37  Ram=5
+      ³  ³  ³     ÃÄlcd_pulse  0/71  Ram=2
+      ³  ³  ³     ³  ÃÄstart_i2c  (Inline)  Ram=0
+      ³  ³  ³     ³  ÃÄwrite_i2c  0/52  Ram=2
+      ³  ³  ³     ³  ÃÄwrite_i2c  0/52  Ram=2
+      ³  ³  ³     ³  ÃÄwrite_i2c  0/52  Ram=2
+      ³  ³  ³     ³  ÀÄstop_i2c  (Inline)  Ram=0
+      ³  ³  ³     ³     ÀÄ@delay_ms1  0/20  Ram=1
+      ³  ³  ³     ÀÄlcd_pulse  0/71  Ram=2
+      ³  ³  ³        ÀÄ*
+      ³  ³  ÃÄlcd_command  0/7  Ram=1
+      ³  ³  ³  ÀÄ*
+      ³  ³  ÃÄlcd_command  0/7  Ram=1
+      ³  ³  ³  ÀÄ*
+      ³  ³  ÃÄlcd_command  0/7  Ram=1
+      ³  ³  ³  ÀÄ*
+      ³  ³  ÃÄlcd_command  0/7  Ram=1
+      ³  ³  ³  ÀÄ*
+      ³  ³  ÀÄ@delay_ms1  0/20  Ram=1
+      ³  ÃÄlcd_setcursor  0/23  Ram=4
+      ³  ³  ÀÄlcd_command  0/7  Ram=1
+      ³  ³     ÀÄ*
+      ³  ÃÄlcd_print  0/37  Ram=3
+      ³  ³  ÀÄlcd_write  (Inline)  Ram=1
+      ³  ³     ÀÄlcd_send  0/37  Ram=5
+      ³  ³        ÀÄ*
+      ³  ÃÄlcd_setcursor  0/23  Ram=4
+      ³  ³  ÀÄ*
+      ³  ÃÄlcd_print  0/37  Ram=3
+      ³  ³  ÀÄ*
+      ³  ÃÄ@delay_ms1  0/20  Ram=1
+      ³  ÃÄlcd_command  0/7  Ram=1
+      ³  ³  ÀÄ*
+      ³  ÀÄservo_hold  0/266  Ram=10
+      ³     ÃÄ@DIV1616  (Inline)  Ram=5
+      ³     ÀÄservo_write  (Inline)  Ram=10
+      ³        ÃÄ@MUL3232  (Inline)  Ram=13
+      ³        ÃÄ@DIV3232  0/81  Ram=13
+      ³        ÀÄservo_write_us  (Inline)  Ram=5
+      ³           ÃÄ@delay_us1  0/15  Ram=1
+      ³           ÃÄ@delay_us1  0/15  Ram=1
+      ³           ÃÄ@delay_us1  0/15  Ram=1
+      ³           ÀÄ@delay_us1  0/15  Ram=1
+      ÀÄloop  1/631  Ram=56
+         ÃÄupdate_display_and_dht  1/1205  Ram=103
+         ³  ÃÄdht22_lire  (Inline)  Ram=12
+         ³  ³  ÃÄDHT22_Read  (Inline)  Ram=2
+         ³  ³  ³  ÃÄDHT22_Start  (Inline)  Ram=0
+         ³  ³  ³  ³  ÀÄ@delay_ms1  0/20  Ram=1
+         ³  ³  ³  ÃÄDHT22_CheckResponse  (Inline)  Ram=0
+         ³  ³  ³  ÃÄDHT22_ReadByte  0/114  Ram=4
+         ³  ³  ³  ÃÄDHT22_ReadByte  0/114  Ram=4
+         ³  ³  ³  ÃÄDHT22_ReadByte  0/114  Ram=4
+         ³  ³  ³  ÃÄDHT22_ReadByte  0/114  Ram=4
+         ³  ³  ³  ÀÄDHT22_ReadByte  0/114  Ram=4
+         ³  ³  ÃÄ@ITOF  0/31  Ram=2
+         ³  ³  ÃÄ@DIVFF  0/204  Ram=14
+         ³  ³  ÃÄ@ITOF  0/31  Ram=2
+         ³  ³  ÃÄ@DIVFF  0/204  Ram=14
+         ³  ³  ÃÄ@ITOF  0/31  Ram=2
+         ³  ³  ÀÄ@DIVFF  0/204  Ram=14
+         ³  ÃÄ@FLT  0/141  Ram=10
+         ³  ÃÄ@FLT  0/141  Ram=10
+         ³  ÃÄ@FLT  0/141  Ram=10
+         ³  ÃÄ@FLT  0/141  Ram=10
+         ³  ÃÄ@FLT  0/141  Ram=10
+         ³  ÃÄ@FLT  0/141  Ram=10
+         ³  ÃÄ@FLT  0/141  Ram=10
+         ³  ÃÄ@FLT  0/141  Ram=10
+         ³  ÃÄlcd_setcursor  0/23  Ram=4
+         ³  ³  ÀÄ*
+         ³  ÃÄ@SPRINTF  0/15  Ram=1
+         ³  ÃÄ@SPRINTF  0/15  Ram=1
+         ³  ÃÄ@PRINTF_L32D_784FPFPF  0/398  Ram=13
+         ³  ³  ÃÄ@MULFF  (Inline)  Ram=13
+         ³  ³  ÃÄ@FTOSD  (Inline)  Ram=5
+         ³  ³  ÃÄ@DIV3232  0/81  Ram=13
+         ³  ³  ÃÄ@SPRINTF  0/15  Ram=1
+         ³  ³  ÃÄ@SPRINTF  0/15  Ram=1
+         ³  ³  ÃÄ@SPRINTF  0/15  Ram=1
+         ³  ³  ÃÄ@SPRINTF  0/15  Ram=1
+         ³  ³  ÀÄ@DIV3232  0/81  Ram=13
+         ³  ÃÄ@SPRINTF  0/15  Ram=1
+         ³  ÃÄ@SPRINTF  0/15  Ram=1
+         ³  ÃÄ@SPRINTF  0/15  Ram=1
+         ³  ÃÄ@PRINTF_L32D_784FPFPF  0/398  Ram=13
+         ³  ³  ÀÄ*
+         ³  ÃÄ@SPRINTF  0/15  Ram=1
+         ³  ÃÄ@SPRINTF  0/15  Ram=1
+         ³  ÃÄlcd_print  0/37  Ram=3
+         ³  ³  ÀÄ*
+         ³  ÃÄ@DIV3232  0/81  Ram=13
+         ³  ÃÄ@DIV3232  0/81  Ram=13
+         ³  ÃÄ@DIV3232  0/81  Ram=13
+         ³  ÃÄlcd_setcursor  0/23  Ram=4
+         ³  ³  ÀÄ*
+         ³  ÃÄ@PRINTF_L32D_784  0/142  Ram=12
+         ³  ³  ÃÄ@DIV3232  0/81  Ram=13
+         ³  ³  ÃÄ@SPRINTF  0/15  Ram=1
+         ³  ³  ÃÄ@SPRINTF  0/15  Ram=1
+         ³  ³  ÃÄ@SPRINTF  0/15  Ram=1
+         ³  ³  ÀÄ@DIV3232  0/81  Ram=13
+         ³  ÃÄ@SPRINTF  0/15  Ram=1
+         ³  ÃÄ@PRINTF_L32D_784  0/142  Ram=12
+         ³  ³  ÀÄ*
+         ³  ÃÄ@PSTRINGCN7_784  (Inline)  Ram=5
+         ³  ³  ÃÄ@SPRINTF  0/15  Ram=1
+         ³  ³  ÀÄ@SPRINTF  0/15  Ram=1
+         ³  ÃÄ@SPRINTF  0/15  Ram=1
+         ³  ÃÄ@SPRINTF  0/15  Ram=1
+         ³  ÃÄ@SPRINTF  0/15  Ram=1
+         ³  ÃÄ@SPRINTF  0/15  Ram=1
+         ³  ÃÄ@SPRINTF  0/15  Ram=1
+         ³  ÃÄ@SPRINTF  0/15  Ram=1
+         ³  ÃÄ@SPRINTF  0/15  Ram=1
+         ³  ÃÄ@SPRINTF  0/15  Ram=1
+         ³  ÃÄ@SPRINTF  0/15  Ram=1
+         ³  ÃÄlcd_print  0/37  Ram=3
+         ³  ³  ÀÄ*
+         ³  ÃÄlcd_setcursor  0/23  Ram=4
+         ³  ³  ÀÄ*
+         ³  ÃÄlcd_print  0/37  Ram=3
+         ³  ³  ÀÄ*
+         ³  ÃÄlcd_setcursor  0/23  Ram=4
+         ³  ³  ÀÄ*
+         ³  ÀÄlcd_print  0/37  Ram=3
+         ³     ÀÄ*
+         ÃÄlcd_command  0/7  Ram=1
+         ³  ÀÄ*
+         ÃÄlcd_setcursor  0/23  Ram=4
+         ³  ÀÄ*
+         ÃÄlcd_print  0/37  Ram=3
+         ³  ÀÄ*
+         ÃÄservo_hold  0/266  Ram=10
+         ³  ÀÄ*
+         ÃÄlcd_setcursor  0/23  Ram=4
+         ³  ÀÄ*
+         ÃÄlcd_print  0/37  Ram=3
+         ³  ÀÄ*
+         ÃÄservo_hold  0/266  Ram=10
+         ³  ÀÄ*
+         ÃÄ@delay_ms1  0/20  Ram=1
+         ÃÄlcd_command  0/7  Ram=1
+         ³  ÀÄ*
+         ÃÄupdate_display_and_dht  1/1205  Ram=103
+         ³  ÀÄ*
+         ÃÄ@DIV3232  0/81  Ram=13
+         ÀÄ@delay_ms1  0/20  Ram=1
